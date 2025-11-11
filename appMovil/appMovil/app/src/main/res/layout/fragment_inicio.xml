@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/plomoOscuro"
+    tools:context=".ui.Splash">
+
+
+    <ImageView
+        android:layout_width="171dp"
+        android:layout_height="165dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="80dp"
+        android:background="@drawable/ic_spotify2"
+        android:contentDescription="@string/spotylogo" />
+
+    <TextView
+        android:layout_width="268dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="75dp"
+        android:layout_marginTop="250dp"
+        android:gravity="center"
+        android:text="@string/millones_de_canciones_gratis_en_spotify"
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnIniciaSesion"
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center"
+        android:layout_marginBottom="50dp"
+        android:background="@drawable/sh_bg_btn_flesh"
+        android:text="@string/inicia_sesion"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/btnRegistrate"
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center"
+        android:layout_marginBottom="110dp"
+        android:background="@drawable/sh_bg_btn_verde"
+        android:text="@string/registrarte_gratis"
+        android:textAllCaps="false"
+        android:textColor="@color/Negrito"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+</FrameLayout>

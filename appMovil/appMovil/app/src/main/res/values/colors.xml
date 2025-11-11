@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verde">#1db954</color>
+    <color name="plomoOscuro">#212121</color>
+    <color name="Negrito">#121212</color>
+    <color name="plomo">#535353</color>
+    <color name="gris">#b3b3b3</color>
+    <color name="white">#FFFFFF</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+
+    <!-- Colores faltantes -->
+    <color name="carmine_pink">#EB4C42</color>
+    <color name="gunmetal">#2A3439</color>
+</resources>

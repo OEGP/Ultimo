@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema principal de la app -->
+    <style name="Theme.ApkKavoshCafe" parent="Theme.MaterialComponents.DayNight.NoActionBar.Bridge">
+        <!-- Colores principales -->
+        <item name="colorPrimary">@color/verde</item>
+        <item name="colorPrimaryVariant">@color/plomoOscuro</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Colores secundarios -->
+        <item name="colorSecondary">@color/verde</item>
+        <item name="colorSecondaryVariant">@color/plomoOscuro</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Barra de estado y navegación -->
+        <item name="android:statusBarColor">@color/plomoOscuro</item>
+        <item name="android:navigationBarColor">@color/Negrito</item>
+    </style>
+</resources>

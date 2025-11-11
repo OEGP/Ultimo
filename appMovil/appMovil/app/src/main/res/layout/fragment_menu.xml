@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/Negrito"
+    tools:context=".ui.Splash">
+
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/perfil"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="47dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/ic_usuario"
+            android:layout_marginEnd="10dp" />
+
+        <Button
+            android:id="@+id/ToCa"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/sh_bg_btn_bright_gray2"
+            android:layout_marginEnd="20dp"
+            android:text="@string/todas"
+            android:textColor="@color/white"/>
+
+        <Button
+            android:id="@+id/PaMus"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/sh_bg_btn_bright_gray2"
+            android:layout_marginEnd="20sp"
+            android:text="@string/musica"
+            android:textColor="@color/white"/>
+
+        <Button
+            android:id="@+id/Podc"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/sh_bg_btn_bright_gray2"
+            android:layout_marginEnd="20dp"
+            android:text="@string/podcasts"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="385dp"
+        android:layout_height="300dp"
+        android:layout_marginHorizontal="5dp"
+        android:layout_marginVertical="65dp"
+        android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="175dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:background="@color/plomo"
+                    android:contentDescription="@string/todo"
+                    android:src="@drawable/ic_heart">
+                </ImageView>
+
+                <Button
+                    android:layout_width="115dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/sh_bg_btn_bright_gray"
+                    android:orientation="vertical"
+                    android:text="@string/tus_me_gusta"
+                    android:textStyle="bold"
+                    android:textColor="@color/white">
+                </Button>
+            </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="175dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="10dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@color/plomo"
+                android:contentDescription="@string/todo"
+                android:src="@drawable/ic_playlist">
+            </ImageView>
+
+            <Button
+                android:layout_width="115dp"
+                android:layout_height="60dp"
+                android:background="@drawable/sh_bg_btn_bright_gray"
+                android:orientation="vertical"
+                android:text="@string/musica_en_ingles"
+                android:textStyle="bold"
+                android:textColor="@color/white">
+            </Button>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="175dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="10dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@color/plomo"
+                android:contentDescription="@string/todo"
+                android:src="@drawable/ic_playlist">
+            </ImageView>
+
+            <Button
+                android:layout_width="115dp"
+                android:layout_height="60dp"
+                android:background="@drawable/sh_bg_btn_bright_gray"
+                android:orientation="vertical"
+                android:text="@string/regueton"
+                android:textStyle="bold"
+                android:textColor="@color/white">
+            </Button>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="175dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="10dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@color/plomo"
+                android:contentDescription="@string/todo"
+                android:src="@drawable/ic_playlist">
+            </ImageView>
+
+            <Button
+                android:layout_width="115dp"
+                android:layout_height="60dp"
+                android:background="@drawable/sh_bg_btn_bright_gray"
+                android:orientation="vertical"
+                android:text="@string/valadas"
+                android:textStyle="bold"
+                android:textColor="@color/white">
+            </Button>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="380dp"
+        android:layout_height="240dp"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginVertical="370dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+
+            android:text="@string/nuevos_lanzamientos_para_ti"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="25sp"
+            android:gravity="center_vertical">
+        </TextView>
+
+        <LinearLayout
+            android:layout_width="380dp"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="112dp"
+                android:layout_height="171dp"
+                android:orientation="vertical"
+                android:layout_marginHorizontal="10dp">
+
+                <Button
+                    android:layout_width="110dp"
+                    android:layout_height="120dp"
+                    android:background="@drawable/ic_playlist">
+                </Button>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="@string/criolla"
+                    android:textColor="@color/white"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:textSize="20sp">
+                </TextView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="112dp"
+                android:layout_height="171dp"
+                android:orientation="vertical"
+                android:layout_marginHorizontal="10dp">
+
+                <Button
+                    android:layout_width="110dp"
+                    android:layout_height="120dp"
+                    android:background="@drawable/ic_playlist">
+                </Button>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="@string/ponk"
+                    android:textColor="@color/white"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:textSize="20sp">
+                </TextView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="112dp"
+                android:layout_height="171dp"
+                android:orientation="vertical">
+
+                <Button
+                    android:layout_width="110dp"
+                    android:layout_height="120dp"
+                    android:background="@drawable/ic_playlist">
+                </Button>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="@string/electronica"
+                    android:textColor="@color/white"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:textSize="20sp">
+                </TextView>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/nav_view"
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:background="@drawable/sh_bg_btn_bright_gray2"
+        app:menu="@menu/bottom_nav_menu">
+
+        <Button
+            android:id="@+id/principal"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/ic_home"
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="10dp"/>
+
+        <Button
+            android:id="@+id/buscar"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/ic_buscar"
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="10dp"/>
+
+        <Button
+            android:id="@+id/biblioteca"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/ic_bi"
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="10dp"/>
+
+        <Button
+            android:id="@+id/premiun"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/ic_butonlogo"
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="10dp"/>
+
+        <Button
+            android:id="@+id/crear"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/ic_crear"
+            android:layout_marginEnd="10dp"
+            android:layout_marginStart="10dp"/>
+
+    </LinearLayout>
+
+</FrameLayout>
